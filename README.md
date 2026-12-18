@@ -2,7 +2,7 @@
 <h3 align="center">Salesforce Developer & Integration Specialist</h3>
 
 <p align="center">
-  I build Salesforce solutions that remove manual work: Apex and LWC development, Flow automation,<br>
+  I build Salesforce solutions that remove manual work: Apex and LWC development, Flow automation,
   and integrations that keep Salesforce in sync with the rest of your tools.
 </p>
 
